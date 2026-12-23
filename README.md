@@ -4,4 +4,4 @@
 
 Для просмотра откройте `index.html` в браузере или запустите в папке проекта `python3 -m http.server 8000` и перейдите на http://localhost:8000.
 
-Репозиторий проекта находится на [GitHub](https://github.com/pan1code/slozhno-sosredotochitsya-ad).
+Репозиторий проекта находится на [GitHub](https://github.com/Oleg-Konev/slozhno-sosredotochitsya-ad).
